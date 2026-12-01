@@ -1,0 +1,53 @@
+name: Govt Portal Notice Watcher
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # public repo ho to "*/15 * * * *" bhi chalega
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Do runs ek saath na chalein (state.json push mein conflict hota hai)
+concurrency:
+  group: govt-notice-watcher
+  cancel-in-progress: false
+
+jobs:
+  check-portals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run watcher script
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python watcher.py
+
+      # always(): script beech mein fail bhi ho to jo alerts ja chuke hain
+      # unka state save ho jaye, warna agli run mein duplicate alerts aayenge
+      - name: Commit updated state.json
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n "$(git status --porcelain state.json)" ]]; then
+            git add state.json
+            git commit -m "chore: update tracked portal links"
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break
+              sleep 5
+            done
+          fi
