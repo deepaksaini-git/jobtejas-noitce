@@ -1,0 +1,252 @@
+[
+  {
+    "name": "SSC (Staff Selection Commission)",
+    "url": "https://ssc.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UPSC (Union Public Service Commission)",
+    "url": "https://upsc.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "IBPS (Banking Recruitment)",
+    "url": "https://www.ibps.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "SBI Careers",
+    "url": "https://sbi.co.in/web/careers/current-openings",
+    "verify_ssl": true
+  },
+  {
+    "name": "RBI Opportunities",
+    "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+    "verify_ssl": true
+  },
+  {
+    "name": "NTA (National Testing Agency)",
+    "url": "https://www.nta.ac.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RRB Chandigarh (Railway)",
+    "url": "https://www.rrbcdg.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RRB Prayagraj (Railway)",
+    "url": "https://www.rrbald.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RRB Mumbai (Railway)",
+    "url": "https://www.rrbmumbai.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RRB Patna (Railway)",
+    "url": "https://www.rrbpatna.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "Join Indian Army",
+    "url": "https://joinindianarmy.nic.in/",
+    "verify_ssl": false
+  },
+  {
+    "name": "Join Indian Navy",
+    "url": "https://www.joinindiannavy.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "Indian Air Force (Agnipath Vayu)",
+    "url": "https://agnipathvayu.cdac.in/AV/",
+    "verify_ssl": true
+  },
+  {
+    "name": "Indian Coast Guard",
+    "url": "https://joinindiancoastguard.cdac.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "DRDO Recruitment (CEPTAM)",
+    "url": "https://www.drdo.gov.in/drdo/careers",
+    "verify_ssl": true
+  },
+  {
+    "name": "ISRO Careers",
+    "url": "https://www.isro.gov.in/Careers.html",
+    "verify_ssl": true
+  },
+  {
+    "name": "India Post GDS Online",
+    "url": "https://indiapostgdsonline.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UPSSSC (UP Subordinate Services)",
+    "url": "https://upsssc.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UPPSC (UP Public Service Commission)",
+    "url": "https://uppsc.up.nic.in/",
+    "verify_ssl": false
+  },
+  {
+    "name": "UP Police (UPPRPB)",
+    "url": "https://uppbpb.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UPPCL (UP Power Corporation)",
+    "url": "https://www.uppcl.org/uppcl/en/page/vacancy-results",
+    "verify_ssl": true
+  },
+  {
+    "name": "BPSC (Bihar Public Service Commission)",
+    "url": "https://www.bpsc.bih.nic.in/",
+    "verify_ssl": false
+  },
+  {
+    "name": "BSSC (Bihar Staff Selection Commission)",
+    "url": "https://bssc.bihar.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "CSBC (Bihar Police Constable)",
+    "url": "https://csbc.bihar.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RSMSSB (Rajasthan Staff Selection Board)",
+    "url": "https://rsmssb.rajasthan.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "RPSC (Rajasthan Public Service Commission)",
+    "url": "https://rpsc.rajasthan.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "HSSC (Haryana Staff Selection Commission)",
+    "url": "https://www.hssc.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "HPSC (Haryana Public Service Commission)",
+    "url": "https://hpsc.gov.in/en-us/",
+    "verify_ssl": true
+  },
+  {
+    "name": "MPESB (MP Employees Selection Board)",
+    "url": "https://esb.mp.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "MPPSC (MP Public Service Commission)",
+    "url": "https://mppsc.mp.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "DSSSB (Delhi Subordinate Services)",
+    "url": "https://dsssb.delhi.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "PSPCL (Punjab State Power Corp)",
+    "url": "https://pspcl.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "PSSSB (Punjab Subordinate Services)",
+    "url": "https://sssb.punjab.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UKSSSC (Uttarakhand Subordinate Services)",
+    "url": "https://sssc.uk.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "UKPSC (Uttarakhand Public Service Commission)",
+    "url": "https://psc.uk.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "JSSC (Jharkhand Staff Selection Commission)",
+    "url": "https://jssc.nic.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "CGPSC (Chhattisgarh Public Service Commission)",
+    "url": "https://psc.cg.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "GPSC (Gujarat Public Service Commission)",
+    "url": "https://gpsc.gujarat.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "MPSC (Maharashtra Public Service Commission)",
+    "url": "https://mpsc.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "WBPSC (West Bengal Public Service Commission)",
+    "url": "https://psc.wb.gov.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "KVS (Kendriya Vidyalaya Sangathan)",
+    "url": "https://kvsangathan.nic.in/en/announcement/",
+    "verify_ssl": true
+  },
+  {
+    "name": "NVS (Navodaya Vidyalaya Samiti)",
+    "url": "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/",
+    "verify_ssl": true
+  },
+  {
+    "name": "CTET (Central Teacher Eligibility Test)",
+    "url": "https://ctet.nic.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "NTPC Careers",
+    "url": "https://careers.ntpc.co.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "ONGC Recruitment",
+    "url": "https://www.ongcindia.com/web/eng/career/recruitment-notices",
+    "verify_ssl": true
+  },
+  {
+    "name": "IOCL Latest Job Openings",
+    "url": "https://iocl.com/latest-job-opening",
+    "verify_ssl": true
+  },
+  {
+    "name": "BHEL Careers",
+    "url": "https://careers.bhel.in/",
+    "verify_ssl": true
+  },
+  {
+    "name": "SAIL Careers",
+    "url": "https://www.sailcareers.com/",
+    "verify_ssl": true
+  },
+  {
+    "name": "PGCIL (Power Grid) Careers",
+    "url": "https://www.powergrid.in/en/job-opportunities",
+    "verify_ssl": true
+  },
+  {
+    "name": "AIIMS Exams",
+    "url": "https://www.aiimsexams.ac.in/",
+    "verify_ssl": true
+  }
+]
