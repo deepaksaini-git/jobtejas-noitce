@@ -43,7 +43,8 @@
    "https://ibpsreg.ibps.in/sbiameoct26/",
    "https://www.ibps.in/index.php/recruitment/",
    "https://www.ibps.in/index.php/tenders",
-   "https://www.ibps.in/index.php/services"
+   "https://www.ibps.in/index.php/services",
+   "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/"
   ],
   "https://sbi.co.in/web/careers/current-openings": [
    "https://sbi.bank.in/web/careers/recruitment-results",
@@ -929,7 +930,8 @@
    "https://www.hssc.gov.in/file/ac1f23cd-9fda-137e-81a1-6827b6770011/result",
    "https://www.hssc.gov.in/file/ac1f23cd-9fda-137e-81a1-64139825000e/result",
    "https://www.hssc.gov.in/file/ac1f23cd-9fda-137e-819f-e719b1920001/result",
-   "https://www.hssc.gov.in/file/ac1f23cd-9f7f-1923-819f-9e104a82000c/result"
+   "https://www.hssc.gov.in/file/ac1f23cd-9f7f-1923-819f-9e104a82000c/result",
+   "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice"
   ],
   "https://dsssb.delhi.gov.in/": [
    "https://dsssb.delhi.gov.in/dsssb/new-examination-and-interview-scheme",
@@ -1013,7 +1015,10 @@
    "https://dsssb.delhi.gov.in/tender/request-proposal-rfp-selection-agencyservice-provider-conducting-online-computer-based",
    "https://dsssb.delhi.gov.in/tender/tender-notice-hiring-video-recording-cameras-alongwith-video-recording-manpower-service",
    "https://dsssb.delhi.gov.in/tender/tender-hiring-video-recordingstill-photography-cameras-alongwith-video-recordingstill",
-   "https://www.digialm.com//OnlineAssessment/index.html?1258%40%40M37="
+   "https://www.digialm.com//OnlineAssessment/index.html?1258%40%40M37=",
+   "https://dsssb.delhi.gov.in/dsssb/notice-no-393-notice-release-marks-and-shortlisting-candidates-trade-skill-test-post-cook",
+   "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
+   "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc"
   ],
   "https://pspcl.in/": [
    "https://pspcl.in/Recruitment",
@@ -1085,7 +1090,9 @@
    "https://pspcl.in/media/Result_CRA-298-21/WhocangotoPress24022025.pdf",
    "https://pspcl.in/tariff-notices-petitions.aspx",
    "https://pspcl.in/media/pdf/udatedfaq.pdf",
-   "https://pspcl.in/media/HolidaysList2026.pdf"
+   "https://pspcl.in/media/HolidaysList2026.pdf",
+   "https://home.pspcl.in/LatestNewsDoc/PublicNotice-TechnicalIssue-02_12_2026_04_30_17.pdf",
+   "https://home.pspcl.in/LatestNewsDoc/PublicNotice-TechnicalIssue-02_12_2026_04_31_25.pdf"
   ],
   "https://sssc.uk.gov.in/": [
    "https://sssc.uk.gov.in/examination-controller/",
@@ -1198,7 +1205,9 @@
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_News & Jobs_20112026_213002.pdf",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_19112026_153228.pdf",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_13112026_094312.pdf",
-   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf"
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/SAIL-CFP_News & Jobs_12112026_094350.pdf",
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News & Jobs_02122026_171618.pdf",
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_02122026_152842.pdf"
   ],
   "https://www.powergrid.in/en/job-opportunities": [
    "https://www.powergrid.in/en/annual-results",
@@ -1956,37 +1965,37 @@
   ]
  },
  "failures": {
-  "https://ssc.gov.in/": 1,
-  "https://www.nta.ac.in/": 1,
-  "https://www.rrbcdg.gov.in/": 1,
-  "https://www.rrbald.gov.in/": 1,
-  "https://www.rrbmumbai.gov.in/": 1,
-  "https://www.rrbpatna.gov.in/": 1,
-  "https://joinindianarmy.nic.in/": 1,
-  "https://www.joinindiannavy.gov.in/": 1,
-  "https://agnipathvayu.cdac.in/AV/": 1,
-  "https://joinindiancoastguard.cdac.in/": 1,
-  "https://www.drdo.gov.in/drdo/careers": 1,
-  "https://upsssc.gov.in/": 1,
-  "https://www.uppcl.org/uppcl/en/page/vacancy-results": 1,
-  "https://www.bpsc.bih.nic.in/": 1,
-  "https://bssc.bihar.gov.in/": 1,
-  "https://rsmssb.rajasthan.gov.in/": 1,
-  "https://rpsc.rajasthan.gov.in/": 1,
-  "https://hpsc.gov.in/en-us/": 1,
-  "https://esb.mp.gov.in/": 1,
-  "https://mppsc.mp.gov.in/": 1,
-  "https://sssb.punjab.gov.in/": 1,
-  "https://psc.uk.gov.in/": 1,
-  "https://jssc.nic.in/": 1,
-  "https://psc.cg.gov.in/": 1,
-  "https://gpsc.gujarat.gov.in/": 1,
-  "https://mpsc.gov.in/": 1,
-  "https://psc.wb.gov.in/": 1,
-  "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/": 1,
-  "https://careers.ntpc.co.in/": 1,
-  "https://www.ongcindia.com/web/eng/career/recruitment-notices": 1,
-  "https://iocl.com/latest-job-opening": 1,
-  "https://careers.bhel.in/": 1
+  "https://ssc.gov.in/": 2,
+  "https://www.nta.ac.in/": 2,
+  "https://www.rrbcdg.gov.in/": 2,
+  "https://www.rrbald.gov.in/": 2,
+  "https://www.rrbmumbai.gov.in/": 2,
+  "https://www.rrbpatna.gov.in/": 2,
+  "https://joinindianarmy.nic.in/": 2,
+  "https://www.joinindiannavy.gov.in/": 2,
+  "https://agnipathvayu.cdac.in/AV/": 2,
+  "https://joinindiancoastguard.cdac.in/": 2,
+  "https://www.drdo.gov.in/drdo/careers": 2,
+  "https://upsssc.gov.in/": 2,
+  "https://www.uppcl.org/uppcl/en/page/vacancy-results": 2,
+  "https://www.bpsc.bih.nic.in/": 2,
+  "https://bssc.bihar.gov.in/": 2,
+  "https://rsmssb.rajasthan.gov.in/": 2,
+  "https://rpsc.rajasthan.gov.in/": 2,
+  "https://hpsc.gov.in/en-us/": 2,
+  "https://esb.mp.gov.in/": 2,
+  "https://mppsc.mp.gov.in/": 2,
+  "https://sssb.punjab.gov.in/": 2,
+  "https://psc.uk.gov.in/": 2,
+  "https://jssc.nic.in/": 2,
+  "https://psc.cg.gov.in/": 2,
+  "https://gpsc.gujarat.gov.in/": 2,
+  "https://mpsc.gov.in/": 2,
+  "https://psc.wb.gov.in/": 2,
+  "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/": 2,
+  "https://careers.ntpc.co.in/": 2,
+  "https://www.ongcindia.com/web/eng/career/recruitment-notices": 2,
+  "https://iocl.com/latest-job-opening": 2,
+  "https://careers.bhel.in/": 2
  }
 }
