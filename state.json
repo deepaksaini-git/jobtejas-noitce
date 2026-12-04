@@ -44,7 +44,9 @@
    "https://www.ibps.in/index.php/recruitment/",
    "https://www.ibps.in/index.php/tenders",
    "https://www.ibps.in/index.php/services",
-   "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/"
+   "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+   "https://ibpsreg.ibps.in/psbltoct26/",
+   "https://ibpsreg.ibps.in/sbirajmoct26/"
   ],
   "https://sbi.co.in/web/careers/current-openings": [
    "https://sbi.bank.in/web/careers/recruitment-results",
@@ -448,7 +450,8 @@
    "https://sbi.bank.in/documents/77530/43947057/160724-SBI+-+CRPD-SCO-2024-25_01+-+Hindi.pdf/7c3f61a2-38f3-8706-482a-f795905bee3f?t=1721115736149",
    "https://sbi.bank.in/documents/77530/43947057/060624-sco-01.pdf/501ed6a8-64b0-366d-ab6b-b731be80a7eb?t=1717673735824",
    "https://sbi.bank.in/documents/77530/43947057/200824-sco_01_select+list_DBA.pdf/e34d2134-ab81-7487-7b69-e4f3005dabb7?t=1724154837219",
-   "https://sbi.bank.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_31+-+Hindi.pdf/625a40ac-38e7-fab5-c5a5-d5e0650e432b?t=1796217802457"
+   "https://sbi.bank.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_31+-+Hindi.pdf/625a40ac-38e7-fab5-c5a5-d5e0650e432b?t=1796217802457",
+   "https://sbi.bank.in/documents/77530/57941334/04122026_SCO_26_INT_SCH.pdf/6b4b02bd-d4ca-5285-d82f-d50ed4e489ca?t=1796366353811"
   ],
   "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": [
    "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
@@ -456,7 +459,8 @@
    "https://opportunities.rbi.org.in/downloads/Class_I_(Officers)_Annual_Recruitment_Calendar_2027.pdf",
    "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2802",
    "https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf",
-   "https://rbi.org.in/Scripts/BS_ViewTenders.aspx"
+   "https://rbi.org.in/Scripts/BS_ViewTenders.aspx",
+   "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241"
   ],
   "https://www.isro.gov.in/Careers.html": [
    "https://www.isro.gov.in/ISTRACRecruitment4.html",
@@ -704,7 +708,8 @@
    "https://uppbpb.gov.in/FilesUploaded/Notice/Final_with_Notice_List_1_2_SI_2020_213d48b1b7-79ed-4c56-ac69-f1072e647331.pdf",
    "https://admitcards.iroams.com/AdmitCards/upprpbpeteventadmitcardsiapsimp/index.php",
    "https://uppbpb.gov.in/FilesUploaded/Notice/MT_notice_website600048d1-6b7c-4f10-9fe5-d9c0f2dd0169.pdf",
-   "https://uppbpb.gov.in/Home/Result"
+   "https://uppbpb.gov.in/Home/Result",
+   "https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
   ],
   "https://csbc.bihar.gov.in/": [
    "https://csbc.bihar.gov.in/Notices.htm",
@@ -1974,38 +1979,37 @@
   ]
  },
  "failures": {
-  "https://ssc.gov.in/": 4,
-  "https://www.nta.ac.in/": 4,
-  "https://www.rrbcdg.gov.in/": 4,
-  "https://www.rrbald.gov.in/": 4,
-  "https://www.rrbmumbai.gov.in/": 4,
-  "https://www.rrbpatna.gov.in/": 4,
-  "https://joinindianarmy.nic.in/": 4,
-  "https://www.joinindiannavy.gov.in/": 4,
-  "https://agnipathvayu.cdac.in/AV/": 4,
-  "https://joinindiancoastguard.cdac.in/": 4,
-  "https://www.drdo.gov.in/drdo/careers": 4,
-  "https://upsssc.gov.in/": 4,
-  "https://www.uppcl.org/uppcl/en/page/vacancy-results": 4,
-  "https://www.bpsc.bih.nic.in/": 4,
-  "https://bssc.bihar.gov.in/": 4,
-  "https://rsmssb.rajasthan.gov.in/": 4,
-  "https://rpsc.rajasthan.gov.in/": 4,
-  "https://hpsc.gov.in/en-us/": 4,
-  "https://esb.mp.gov.in/": 4,
-  "https://mppsc.mp.gov.in/": 4,
-  "https://sssb.punjab.gov.in/": 4,
-  "https://psc.uk.gov.in/": 4,
-  "https://jssc.nic.in/": 4,
-  "https://psc.cg.gov.in/": 4,
-  "https://gpsc.gujarat.gov.in/": 4,
-  "https://mpsc.gov.in/": 4,
-  "https://psc.wb.gov.in/": 4,
-  "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/": 4,
-  "https://careers.ntpc.co.in/": 4,
-  "https://www.ongcindia.com/web/eng/career/recruitment-notices": 4,
-  "https://iocl.com/latest-job-opening": 4,
-  "https://careers.bhel.in/": 4,
-  "https://www.ibps.in/": 1
+  "https://ssc.gov.in/": 5,
+  "https://www.nta.ac.in/": 5,
+  "https://www.rrbcdg.gov.in/": 5,
+  "https://www.rrbald.gov.in/": 5,
+  "https://www.rrbmumbai.gov.in/": 5,
+  "https://www.rrbpatna.gov.in/": 5,
+  "https://joinindianarmy.nic.in/": 5,
+  "https://www.joinindiannavy.gov.in/": 5,
+  "https://agnipathvayu.cdac.in/AV/": 5,
+  "https://joinindiancoastguard.cdac.in/": 5,
+  "https://www.drdo.gov.in/drdo/careers": 5,
+  "https://upsssc.gov.in/": 5,
+  "https://www.uppcl.org/uppcl/en/page/vacancy-results": 5,
+  "https://www.bpsc.bih.nic.in/": 5,
+  "https://bssc.bihar.gov.in/": 5,
+  "https://rsmssb.rajasthan.gov.in/": 5,
+  "https://rpsc.rajasthan.gov.in/": 5,
+  "https://hpsc.gov.in/en-us/": 5,
+  "https://esb.mp.gov.in/": 5,
+  "https://mppsc.mp.gov.in/": 5,
+  "https://sssb.punjab.gov.in/": 5,
+  "https://psc.uk.gov.in/": 5,
+  "https://jssc.nic.in/": 5,
+  "https://psc.cg.gov.in/": 5,
+  "https://gpsc.gujarat.gov.in/": 5,
+  "https://mpsc.gov.in/": 5,
+  "https://psc.wb.gov.in/": 5,
+  "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/": 5,
+  "https://careers.ntpc.co.in/": 5,
+  "https://www.ongcindia.com/web/eng/career/recruitment-notices": 5,
+  "https://iocl.com/latest-job-opening": 5,
+  "https://careers.bhel.in/": 5
  }
 }
