@@ -477,7 +477,9 @@
    "https://sbi.bank.in/documents/77530/57941334/CTC+Negotiation.pdf/b025ad8d-2c29-601f-5a49-874af43b18ec?t=1796885085470",
    "https://sbi.bank.in/documents/77530/57941334/BIODATA+FORMAT_SCO_2026-27_03.pdf/bc153329-617e-3c7f-43e7-6fddc0aa2ef5?t=1796887536132",
    "https://sbi.bank.in/documents/77530/57941334/10122026_SCO_20_INT_SCH_NEW.pdf/c0a14cda-36a1-1fa0-6a07-5e1d91346df1?t=1796908614924",
-   "https://sbi.bank.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691"
+   "https://sbi.bank.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691",
+   "https://sbi.bank.in/documents/77530/57941334/16122026_SCO_36_INT_SCH_.pdf/a03fcc9c-d57e-5e34-5a85-afda9ef8d5b7?t=1797425071326",
+   "https://sbi.bank.in/documents/77530/57941334/16122026_SCO_24_INT_SCH.pdf/e5c45696-8119-64a6-7b10-44895317e29d?t=1797424900416"
   ],
   "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": [
    "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
@@ -1206,7 +1208,8 @@
    "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
    "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612111233926644.pdf",
    "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612112040994247.pdf",
-   "https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78"
+   "https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78",
+   "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612161817547785.pdf"
   ],
   "https://kvsangathan.nic.in/en/announcement/": [
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2025/05/2025051479.pdf",
@@ -1255,7 +1258,15 @@
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf",
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121468.pdf",
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121538.pdf",
-   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121594.pdf"
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121594.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121663.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121691.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121624.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121666.pdf"
   ],
   "https://ctet.nic.in/": [
    "https://ctet.nic.in/view-centre-city-for-ctet-dec-2026/",
@@ -2107,12 +2118,6 @@
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
   "https://careers.bhel.in/": 9,
-  "https://www.ibps.in/": 6,
-  "https://upsc.gov.in/": 1,
-  "https://uppsc.up.nic.in/": 1,
-  "https://uppbpb.gov.in/": 1,
-  "https://sssc.uk.gov.in/": 1,
-  "https://kvsangathan.nic.in/en/announcement/": 1,
-  "https://ctet.nic.in/": 1
+  "https://www.ibps.in/": 7
  }
 }
