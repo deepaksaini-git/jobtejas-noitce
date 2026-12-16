@@ -1084,7 +1084,8 @@
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_17.pdf",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_21_0.pdf",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf",
-   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf"
+   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf",
+   "https://dsssbonline.nic.in/AdmitCardEntry.aspx"
   ],
   "https://pspcl.in/": [
    "https://pspcl.in/Recruitment",
@@ -2106,6 +2107,12 @@
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
   "https://careers.bhel.in/": 9,
-  "https://www.ibps.in/": 5
+  "https://www.ibps.in/": 6,
+  "https://upsc.gov.in/": 1,
+  "https://uppsc.up.nic.in/": 1,
+  "https://uppbpb.gov.in/": 1,
+  "https://sssc.uk.gov.in/": 1,
+  "https://kvsangathan.nic.in/en/announcement/": 1,
+  "https://ctet.nic.in/": 1
  }
 }
