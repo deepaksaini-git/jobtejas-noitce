@@ -60,7 +60,8 @@
    "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf",
    "https://www.ibps.in/index.php/specialist-officers-xvi/",
    "https://ibpsreg.ibps.in/crnssbloct26/",
-   "https://ibpsreg.ibps.in/nseclnove26/"
+   "https://ibpsreg.ibps.in/nseclnove26/",
+   "https://www.ibps.in/index.php/clerical-cadre-xvi/"
   ],
   "https://sbi.co.in/web/careers/current-openings": [
    "https://sbi.bank.in/web/careers/recruitment-results",
@@ -485,7 +486,9 @@
    "https://sbi.bank.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691",
    "https://sbi.bank.in/documents/77530/57941334/16122026_SCO_36_INT_SCH_.pdf/a03fcc9c-d57e-5e34-5a85-afda9ef8d5b7?t=1797425071326",
    "https://sbi.bank.in/documents/77530/57941334/16122026_SCO_24_INT_SCH.pdf/e5c45696-8119-64a6-7b10-44895317e29d?t=1797424900416",
-   "https://sbi.bank.in/documents/77530/57941334/SCO_20_INT_SCH_NEW.pdf/6eb636f3-91fc-c8f8-ac95-99de89d88da2?t=1797598436646"
+   "https://sbi.bank.in/documents/77530/57941334/SCO_20_INT_SCH_NEW.pdf/6eb636f3-91fc-c8f8-ac95-99de89d88da2?t=1797598436646",
+   "https://sbi.bank.in/documents/77530/57941334/SCO_26_CMSelectlist.pdf/a344a66c-4b82-d5c7-ecb8-0eb02896fede?t=1797684766509",
+   "https://sbi.bank.in/documents/77530/57941334/sco_26_SELECT+list_MGR+.pdf/b3664467-873a-452e-8ef8-d5aff236f134?t=1797684672666"
   ],
   "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": [
    "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
@@ -2142,8 +2145,6 @@
   "https://careers.ntpc.co.in/": 9,
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
-  "https://careers.bhel.in/": 9,
-  "https://sbi.co.in/web/careers/current-openings": 2,
-  "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": 1
+  "https://careers.bhel.in/": 9
  }
 }
