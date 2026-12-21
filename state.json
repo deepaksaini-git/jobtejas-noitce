@@ -61,7 +61,8 @@
    "https://www.ibps.in/index.php/specialist-officers-xvi/",
    "https://ibpsreg.ibps.in/crnssbloct26/",
    "https://ibpsreg.ibps.in/nseclnove26/",
-   "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+   "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "https://www.ibps.in/index.php/careers/"
   ],
   "https://sbi.co.in/web/careers/current-openings": [
    "https://sbi.bank.in/web/careers/recruitment-results",
@@ -1104,7 +1105,8 @@
    "https://dsssb.delhi.gov.in/dsssb/order-representationlegal-notice-dated-12102026-ro-non-nomination-ms-usha-rani-post-auxiliary",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/216.pdf",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/215_2.pdf",
-   "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3"
+   "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3",
+   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0001_3.pdf"
   ],
   "https://pspcl.in/": [
    "https://pspcl.in/Recruitment",
@@ -1299,7 +1301,9 @@
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122040.pdf",
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122022.pdf",
    "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122017.pdf",
-   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf"
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122148.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf"
   ],
   "https://ctet.nic.in/": [
    "https://ctet.nic.in/view-centre-city-for-ctet-dec-2026/",
@@ -1355,7 +1359,9 @@
    "http://sailcareers.com/sail2026ypbokaro/SAIL2026YPBokaroIntCallLetter.aspx",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_08122026_110254.pdf",
-   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_15122026_165212.pdf"
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_15122026_165212.pdf",
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_21122026_143925.pdf",
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_21122026_143759.pdf"
   ],
   "https://www.powergrid.in/en/job-opportunities": [
    "https://www.powergrid.in/en/annual-results",
@@ -2150,7 +2156,6 @@
   "https://careers.ntpc.co.in/": 9,
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
-  "https://careers.bhel.in/": 9,
-  "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": 2
+  "https://careers.bhel.in/": 9
  }
 }
