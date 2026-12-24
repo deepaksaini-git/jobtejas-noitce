@@ -1392,7 +1392,8 @@
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_08122026_110254.pdf",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_15122026_165212.pdf",
    "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News & Jobs_21122026_143925.pdf",
-   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_21122026_143759.pdf"
+   "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News & Jobs_21122026_143759.pdf",
+   "https://sailcareers.com:443/SAIL2026YPBSPCFP/Default.aspx"
   ],
   "https://www.powergrid.in/en/job-opportunities": [
    "https://www.powergrid.in/en/annual-results",
@@ -2187,6 +2188,7 @@
   "https://careers.ntpc.co.in/": 9,
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
-  "https://careers.bhel.in/": 9
+  "https://careers.bhel.in/": 9,
+  "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx": 1
  }
 }
