@@ -532,7 +532,8 @@
    "https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf",
    "https://rbi.org.in/Scripts/BS_ViewTenders.aspx",
    "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
-   "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272"
+   "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
+   "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273"
   ],
   "https://www.isro.gov.in/Careers.html": [
    "https://www.isro.gov.in/ISTRACRecruitment4.html",
@@ -808,7 +809,8 @@
    "https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf",
    "https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf",
    "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-   "https://uppbpb.gov.in/FilesUploaded/Notice/20261229144451055ff155cc2-f390-4990-b4d8-2365cea39fc2.pdf"
+   "https://uppbpb.gov.in/FilesUploaded/Notice/20261229144451055ff155cc2-f390-4990-b4d8-2365cea39fc2.pdf",
+   "https://admitcards.iroams.com/AdmitCards/upprpbpeteventadmitcards1920jan2027/"
   ],
   "https://csbc.bihar.gov.in/": [
    "https://csbc.bihar.gov.in/Notices.htm",
@@ -1169,7 +1171,9 @@
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/54-24.pdf",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/49-25.pdf",
    "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
-   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf"
+   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
+   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/11-26.pdf",
+   "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/speakin_order_3.pdf"
   ],
   "https://pspcl.in/": [
    "https://pspcl.in/Recruitment",
@@ -2257,8 +2261,6 @@
   "https://careers.ntpc.co.in/": 9,
   "https://www.ongcindia.com/web/eng/career/recruitment-notices": 9,
   "https://iocl.com/latest-job-opening": 9,
-  "https://careers.bhel.in/": 9,
-  "https://sbi.co.in/web/careers/current-openings": 1,
-  "https://www.hssc.gov.in/": 1
+  "https://careers.bhel.in/": 9
  }
 }
